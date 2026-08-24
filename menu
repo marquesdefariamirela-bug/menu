@@ -30,9 +30,11 @@ class Home extends StatelessWidget {
 
       // Menu inferior
       bottomNavigationBar: BottomNavigationBar(
-        items: [
+      backgroundColor: Colors.blue,
+      
 
-          // Botão Home
+
+          items: [
           BottomNavigationBarItem(
             icon: Icon(Icons.home),
             label: 'Home',
@@ -54,3 +56,524 @@ class Home extends StatelessWidget {
     );
   }
 }
+
+
+
+
+
+# 📱 Menu Inferior — Flutter
+
+Projeto desenvolvido em **Flutter** com o objetivo de estudar e implementar um **menu de navegação inferior** utilizando o componente `BottomNavigationBar`.
+
+O projeto apresenta uma tela principal com uma barra superior, um conteúdo central e um menu inferior contendo as opções **Home**, **Principal** e **Logout**.
+
+---
+
+## 📌 Sobre o projeto
+
+O projeto **Menu Inferior** foi desenvolvido como uma atividade prática para compreender os principais componentes de interface do Flutter e a organização básica de uma aplicação.
+
+A aplicação utiliza o `Scaffold` como estrutura principal da tela e implementa um `BottomNavigationBar` para apresentar opções de navegação na parte inferior.
+
+### 🎯 Objetivos
+
+* Criar um projeto utilizando Flutter;
+* Identificar e configurar o projeto como `menu_inferior`;
+* Habilitar a execução do projeto para Web;
+* Compreender a estrutura de um arquivo `main.dart`;
+* Utilizar `MaterialApp`;
+* Criar uma tela utilizando `StatelessWidget`;
+* Utilizar `Scaffold`;
+* Criar uma barra superior com `AppBar`;
+* Criar conteúdo utilizando `Center` e `Text`;
+* Utilizar `BottomNavigationBar`;
+* Utilizar `items` para adicionar opções ao menu;
+* Criar botões com `BottomNavigationBarItem`;
+* Adicionar ícones utilizando `Icon`;
+* Adicionar nomes aos itens utilizando `label`;
+* Personalizar as cores da interface.
+
+---
+
+# 🛠️ Tecnologias utilizadas
+
+* **Flutter**
+* **Dart**
+* **Visual Studio Code**
+* **Flutter Web**
+
+---
+
+# 📂 Estrutura do projeto
+
+A principal parte do projeto está localizada no arquivo:
+
+```text
+lib/
+└── main.dart
+```
+
+O arquivo `main.dart` contém a estrutura principal da aplicação.
+
+---
+
+# 🚀 Configuração do projeto
+
+## 1. Criar o projeto
+
+O projeto foi identificado com o nome:
+
+```text
+menu_inferior
+```
+
+Esse nome representa a finalidade principal da aplicação: apresentar um menu de navegação localizado na parte inferior da tela.
+
+---
+
+## 2. Habilitar o Flutter Web
+
+Para permitir que o projeto seja executado no navegador, foi utilizada a configuração do Flutter Web.
+
+No Visual Studio Code:
+
+1. Pressione `Ctrl + Shift + P`;
+2. Procure por **Select Device**;
+3. Selecione a opção correspondente;
+4. Habilite o suporte para Web;
+5. Escolha um navegador para executar o projeto.
+
+---
+
+# 💻 Estrutura do código
+
+O projeto começa importando os componentes visuais do Flutter:
+
+```dart
+import 'package:flutter/material.dart';
+```
+
+O `material.dart` disponibiliza diversos widgets utilizados na construção da interface.
+
+---
+
+# ▶️ Função `main()`
+
+A função `main()` é o ponto inicial da aplicação.
+
+```dart
+void main() {
+  runApp(
+    MaterialApp(
+      home: Home(),
+    ),
+  );
+}
+```
+
+### Componentes utilizados:
+
+**`main()`**
+
+É o ponto de entrada do programa.
+
+**`runApp()`**
+
+Inicia a aplicação Flutter.
+
+**`MaterialApp`**
+
+É utilizado como estrutura inicial da aplicação.
+
+**`home: Home()`**
+
+Define a tela `Home` como a primeira tela exibida.
+
+---
+
+# 🏠 Classe Home
+
+A tela principal foi criada através da classe:
+
+```dart
+class Home extends StatelessWidget {
+```
+
+A classe utiliza `StatelessWidget`, pois a interface apresentada inicialmente não precisa armazenar um estado que seja alterado durante a execução.
+
+---
+
+# 🧱 Scaffold
+
+O `Scaffold` é utilizado para organizar a estrutura visual da tela.
+
+```dart
+return Scaffold(
+```
+
+Neste projeto, ele é responsável por organizar:
+
+```text
+Scaffold
+├── AppBar
+├── Body
+└── BottomNavigationBar
+```
+
+---
+
+# 🔝 AppBar
+
+A barra superior foi criada utilizando o `AppBar`.
+
+```dart
+appBar: AppBar(
+  title: Text('Menu Inferior'),
+),
+```
+
+O `AppBar` apresenta o título:
+
+**Menu Inferior**
+
+Também é possível personalizar sua aparência, por exemplo:
+
+```dart
+appBar: AppBar(
+  backgroundColor: Colors.blue,
+  title: Text('Menu Inferior'),
+),
+```
+
+Nesse caso, a barra superior recebe a cor azul.
+
+---
+
+# 📄 Body
+
+O conteúdo principal da tela é definido dentro do `body`.
+
+```dart
+body: Center(
+  child: Text(
+    'Minha tela',
+    style: TextStyle(fontSize: 24),
+  ),
+),
+```
+
+### Componentes:
+
+**`body`**
+
+Representa o conteúdo principal da tela.
+
+**`Center`**
+
+Centraliza o conteúdo.
+
+**`Text`**
+
+Apresenta o texto na tela.
+
+**`TextStyle`**
+
+Permite personalizar a aparência do texto.
+
+Neste projeto, o tamanho da fonte foi definido como:
+
+```dart
+fontSize: 24
+```
+
+---
+
+# ⬇️ BottomNavigationBar
+
+O principal componente estudado no projeto é o:
+
+```dart
+BottomNavigationBar
+```
+
+Ele cria um menu de navegação localizado na parte inferior da tela.
+
+```dart
+bottomNavigationBar: BottomNavigationBar(
+```
+
+Visualmente, a estrutura pode ser representada assim:
+
+```text
+┌──────────────────────────────┐
+│       Menu Inferior          │
+├──────────────────────────────┤
+│                              │
+│         Minha tela           │
+│                              │
+├──────────────────────────────┤
+│  🏠       ⚙️        🚪       │
+│ Home   Principal    Logout   │
+└──────────────────────────────┘
+```
+
+---
+
+# 📋 Items
+
+Para adicionar os botões ao `BottomNavigationBar`, foi utilizado:
+
+```dart
+items: [
+```
+
+O `items` recebe uma lista de elementos.
+
+Cada elemento representa uma opção do menu.
+
+A estrutura utilizada é:
+
+```text
+BottomNavigationBar
+        ↓
+      items
+        ↓
+BottomNavigationBarItem
+        ↓
+   icon + label
+```
+
+---
+
+# 🏠 Botão Home
+
+O primeiro botão utiliza:
+
+```dart
+BottomNavigationBarItem(
+  icon: Icon(Icons.home),
+  label: 'Home',
+),
+```
+
+### Elementos:
+
+* `BottomNavigationBarItem` → cria o item;
+* `Icon` → adiciona o ícone;
+* `Icons.home` → define o ícone de casa;
+* `label` → define o nome como "Home".
+
+---
+
+# ⚙️ Botão Principal
+
+O segundo botão utiliza:
+
+```dart
+BottomNavigationBarItem(
+  icon: Icon(Icons.settings),
+  label: 'Principal',
+),
+```
+
+Foi utilizado o ícone:
+
+```dart
+Icons.settings
+```
+
+E o nome apresentado é:
+
+```text
+Principal
+```
+
+---
+
+# 🚪 Botão Logout
+
+O terceiro botão utiliza:
+
+```dart
+BottomNavigationBarItem(
+  icon: Icon(Icons.logout),
+  label: 'Logout',
+),
+```
+
+Foi utilizado:
+
+```dart
+Icons.logout
+```
+
+para representar a opção de saída.
+
+O texto apresentado é:
+
+```text
+Logout
+```
+
+> **Observação:** nesta versão do projeto, o botão Logout representa visualmente uma opção de saída, mas ainda não possui uma lógica de autenticação ou encerramento de sessão implementada.
+
+---
+
+# 🎨 Personalização de cores
+
+O menu pode ser personalizado através de propriedades do `BottomNavigationBar`.
+
+Exemplo:
+
+```dart
+bottomNavigationBar: BottomNavigationBar(
+  backgroundColor: Colors.blue,
+  selectedItemColor: Colors.white,
+  unselectedItemColor: Colors.grey,
+
+  items: [
+    BottomNavigationBarItem(
+      icon: Icon(Icons.home),
+      label: 'Home',
+    ),
+    BottomNavigationBarItem(
+      icon: Icon(Icons.settings),
+      label: 'Principal',
+    ),
+    BottomNavigationBarItem(
+      icon: Icon(Icons.logout),
+      label: 'Logout',
+    ),
+  ],
+),
+```
+
+### Propriedades utilizadas:
+
+| Propriedade           | Função                                  |
+| --------------------- | --------------------------------------- |
+| `backgroundColor`     | Define a cor do fundo do menu           |
+| `selectedItemColor`   | Define a cor do item selecionado        |
+| `unselectedItemColor` | Define a cor dos itens não selecionados |
+
+---
+
+# 🧩 Componentes principais
+
+| Componente                | Função                                 |
+| ------------------------- | -------------------------------------- |
+| `MaterialApp`             | Estrutura inicial da aplicação         |
+| `StatelessWidget`         | Criação de uma tela sem estado mutável |
+| `Scaffold`                | Estrutura principal da interface       |
+| `AppBar`                  | Barra superior                         |
+| `body`                    | Conteúdo principal                     |
+| `Center`                  | Centralização do conteúdo              |
+| `Text`                    | Exibição de textos                     |
+| `TextStyle`               | Personalização dos textos              |
+| `BottomNavigationBar`     | Criação do menu inferior               |
+| `items`                   | Lista de opções do menu                |
+| `BottomNavigationBarItem` | Criação de cada opção                  |
+| `Icon`                    | Exibição dos ícones                    |
+| `label`                   | Nome de cada opção                     |
+
+---
+
+# 📊 Fluxo do projeto
+
+A organização do código pode ser entendida da seguinte forma:
+
+```text
+main()
+  ↓
+runApp()
+  ↓
+MaterialApp
+  ↓
+Home()
+  ↓
+Scaffold
+  ├── AppBar
+  │     └── "Menu Inferior"
+  │
+  ├── Body
+  │     └── "Minha tela"
+  │
+  └── BottomNavigationBar
+          ↓
+        items
+          ↓
+   ┌──────┼────────┐
+   ↓      ↓        ↓
+ Home  Principal  Logout
+   ↓      ↓        ↓
+  🏠      ⚙️       🚪
+```
+
+---
+
+# 📚 Conceitos aprendidos
+
+Durante o desenvolvimento do projeto foram trabalhados conceitos importantes do Flutter:
+
+* Estrutura básica de uma aplicação Flutter;
+* Função `main()`;
+* `MaterialApp`;
+* Criação de widgets;
+* `StatelessWidget`;
+* `BuildContext`;
+* `Scaffold`;
+* `AppBar`;
+* `body`;
+* `BottomNavigationBar`;
+* `BottomNavigationBarItem`;
+* Listas utilizando `items`;
+* Ícones com `Icons`;
+* Textos com `Text`;
+* Estilização com `TextStyle`;
+* Personalização de cores;
+* Execução utilizando Flutter Web.
+
+---
+
+# 🎯 Resultado esperado
+
+Ao executar o projeto, o usuário visualiza uma tela contendo:
+
+* Uma barra superior com o título **Menu Inferior**;
+* Um conteúdo central com o texto **Minha tela**;
+* Um menu inferior;
+* Três opções:
+
+  * 🏠 Home;
+  * ⚙️ Principal;
+  * 🚪 Logout.
+
+---
+
+# 🔮 Possíveis melhorias futuras
+
+O projeto pode ser expandido posteriormente com funcionalidades como:
+
+* Criar páginas diferentes para Home e Principal;
+* Fazer os itens do menu realmente realizarem navegação;
+* Implementar uma tela de login;
+* Criar uma funcionalidade real de Logout;
+* Adicionar animações;
+* Adicionar imagens;
+* Personalizar ainda mais as cores;
+* Utilizar `Navigator` para navegação entre telas;
+* Adicionar ícones e componentes personalizados;
+* Criar uma interface responsiva para diferentes tamanhos de tela.
+
+---
+
+# 👩‍💻 Conclusão
+
+O projeto **Menu Inferior** foi desenvolvido com o objetivo de compreender como criar uma interface básica utilizando Flutter e como organizar um menu de navegação na parte inferior da aplicação.
+
+Através do `BottomNavigationBar`, foi possível adicionar diferentes opções utilizando `BottomNavigationBarItem`, ícones e textos.
+
+Além disso, o projeto permitiu compreender a relação entre componentes como `MaterialApp`, `Scaffold`, `AppBar`, `body` e `BottomNavigationBar`, formando a estrutura básica de uma aplicação Flutter.
+
+O resultado é uma aplicação simples, organizada e que pode ser utilizada como base para projetos maiores que necessitem de navegação entre diferentes telas.
+
